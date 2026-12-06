@@ -21,7 +21,7 @@ Secrets are named by variable (`HF_TOKEN` and an S3 key pair). Two backup skills
 generic left and moved to a private backup plugin. The procedure is in
 [converting-a-private-plugin.md](converting-a-private-plugin.md).
 
-## Workspace plugin: spec-led-certification
+## Workspace plugin: professional-development (formerly spec-led-certification)
 
 A system with all three parts, built August 2026. It predates the overlay and used the
 superseded `~/.claude-plugins/` location; the table gives the current equivalent.
